@@ -128,8 +128,10 @@ D-001. Held a wrong model of `max_turns` counting (thought one turn spans a tool
 trip; it is one model response) — card D-002. Called backstop limits "stop_reasons"
 (they are `ResultMessage` subtypes, not API values).
 
-**Distractor patterns:** No misses in the drill, but the learner's stated lean is toward
-deterministic controls — which is usually right, so the exam's live risk is a
+**Distractor patterns:** No misses in the drill. Instructor *inference*, not stated by the
+learner: a lean toward deterministic controls, drawn from their release skill (scripted
+GH-API checks, allowlisted k8s scripts, YAML ordering) and their unprompted point that a
+skill's HITL gate is only probabilistic. That lean is usually right, so the live risk is a
 deterministic control aimed at the symptom or out of proportion (a hook blocking
 duplicate calls when the data is truncated; a hook gating every billing reply when a tool
 description is the fault). Build future items around "correct kind of control, wrong
